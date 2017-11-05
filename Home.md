@@ -24,8 +24,11 @@ Finally, we request camera permission by calling [createTextureView](https://git
 
 1.  [call createCamera NDK](https://github.com/yge58/caffe2-opencv-ndkcamera/blob/96ad9389aff26f0daa8691f0f3d2861584b233a3/texture-view/src/main/cpp/android_main.cpp#L106).
 
-2.  [call onPreviewSurfaceCreated] (https://github.com/yge58/caffe2-opencv-ndkcamera/blob/96ad9389aff26f0daa8691f0f3d2861584b233a3/texture-view/src/main/cpp/android_main.cpp#L187). It does three things basically. First, create a camera session; Second, create a native image reader; Third, start preview.
-Then we enter the app's main activity cycle, whenever a new frame is available, this method [onSurfaceTextureUpdated](https://github.com/yge58/caffe2-opencv-ndkcamera/blob/96ad9389aff26f0daa8691f0f3d2861584b233a3/texture-view/src/main/java/com/sample/textureview/ViewActivity.java#L203) is getting called every time whenever a frame is out. Inside this method, this is where we call caffe and get result from ndk. 
+2.  [call onPreviewSurfaceCreated] (https://github.com/yge58/caffe2-opencv-ndkcamera/blob/96ad9389aff26f0daa8691f0f3d2861584b233a3/texture-view/src/main/cpp/android_main.cpp#L187). 
+It does three things basically. First, create a camera session; Second, create a native image reader; Third, start preview.
+
+Then we enter the app's main activity cycle, whenever a new frame is available, this method [onSurfaceTextureUpdated](https://github.com/yge58/caffe2-opencv-ndkcamera/blob/96ad9389aff26f0daa8691f0f3d2861584b233a3/texture-view/src/main/java/com/sample/textureview/ViewActivity.java#L203) is getting called every time whenever a frame is out. 
+Inside this method, this is where we call caffe and get result from ndk. 
 
 
 ## 2 - run caffe 
