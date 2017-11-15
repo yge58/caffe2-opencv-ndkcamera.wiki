@@ -1,10 +1,7 @@
 Welcome to the caffe2-opencv-ndkcamera wiki!
 
-> (This wiki is trying to explain the app's major steps, especially the app's activity life-cycle, assuming no prior android development knowledge)
-
 # Prerequisite 
-> I was a total newbie to android development two months ago, I found these docs very helpful.
-Here goes the list,
+
 - [Android App Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
 - [how to debug ndk app](https://developer.android.com/studio/debug/index.html)
 - [NDK basics](https://developer.android.com/ndk/guides/index.html)
